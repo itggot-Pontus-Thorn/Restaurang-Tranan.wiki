@@ -45,3 +45,6 @@ I vår hemsida så är inte allting huller om buller utan dem ligger under klara
 
 **Rule of Thirds:**
 I vår hemsida så ligger allt nära eller på där "rutorna" korsar.
+
+**Målgruppsanpassning:**
+Sidan kommer se fancy ut och man kommer se priserna som är anpassade för rika så vanligt vet att dem inte tillhör här.

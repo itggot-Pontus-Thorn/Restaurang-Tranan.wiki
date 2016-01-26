@@ -48,3 +48,6 @@ I vår hemsida så ligger allt nära eller på där "rutorna" korsar.
 
 **Målgruppsanpassning:**
 Sidan kommer se fancy ut och man kommer se priserna som är anpassade för rika så vanligt vet att dem inte tillhör här.
+
+1.5 Flödescchema / Sitemap
+Vår sites olika delar håller ihop med vaandra på ett väldigt bra sätt där man kan navigera enkelt runt och det står tydligt olika saker. I dem olika delarna i siten så kommer det finnas information om dem anställda, maten, pris, hur man bokar, och om restaurangens historia.

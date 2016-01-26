@@ -41,4 +41,7 @@ I vår hemsidan så använder vi samma fonts, ikoner, headings, färger and sid 
 I vår hemsida så är allt fint utlagda i horisontell och vertikal linje.
 
 **Proximity:**
-I vår hemsida så är inte allting huller om buller utan dem ligger under klara rubriker te.x. som vår mat som ligger under meny
+I vår hemsida så är inte allting huller om buller utan dem ligger under klara rubriker te.x. som vår mat som ligger under meny.
+
+**Rule of Thirds:**
+I vår hemsida så ligger allt nära eller på där "rutorna" korsar.

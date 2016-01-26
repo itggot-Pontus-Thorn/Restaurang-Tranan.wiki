@@ -24,13 +24,18 @@ Ronaldo går in på hemsidan restaurang-tranen.com för att han vill få reda p�
 
 
 ### 1.3 Mockup
-![](https://dl2.pushbulletusercontent.com/oR6Fl8JJTR0hfk9LbAlcgsnZ4D280xuf/picture.jpg)
 
 ### 1.4 CRAP, Rule of Thirds & Målgruppsanpassning
 Contrast:
 i vår hemsidan så är knappen för den sidan man är i mer mörk än dem andra.
+
+
 Repetition :
 I vår hemsidan så använder vi samma fonts, ikoner, headings, färger and sid layout hela tiden.
+
+
 Alignment:
 I vår hemsida så är allt fint utlagda i horisontell och vertikal linje.
+
+
 Proximity:

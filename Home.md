@@ -21,3 +21,15 @@ Zlatan, en av världens mest kända fotbollsspelare. Han går in en dag på rest
 
 ### Scenario 2: 
 Ronaldo går in på hemsidan restaurang-tranen.com för att han vill få reda på vilken adress vår restaurang ligger på och kolla på menyn. Han möts av vår fina hemsida och hittar knappen "om oss" där klickar han och kommer fram till informationen han söker. Det står adress: Origovägen 4. Nu vet Ronaldo vart han ska åka. Sedan klickar han på menyn och får se allt som finns på menyn.
+
+
+### 1.3 Mockup
+
+### 1.4 CRAP, Rule of Thirds & Målgruppsanpassning
+Contrast:
+i vår hemsidan så är knappen för den sidan man är i mer mörk än dem andra.
+Repetition :
+I vår hemsidan så använder vi samma fonts, ikoner, headings, färger and sid layout hela tiden.
+Alignment:
+I vår hemsida så är allt fint utlagda i horisontell och vertikal linje.
+Proximity:

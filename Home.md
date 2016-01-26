@@ -29,7 +29,6 @@ Ronaldo går in på hemsidan restaurang-tranen.com för att han vill få reda p�
 Contrast:
 i vår hemsidan så är knappen för den sidan man är i mer mörk än dem andra.
 
-
 Repetition :
 I vår hemsidan så använder vi samma fonts, ikoner, headings, färger and sid layout hela tiden.
 

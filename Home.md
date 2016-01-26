@@ -24,6 +24,10 @@ Ronaldo går in på hemsidan restaurang-tranen.com för att han vill få reda p�
 
 
 ### 1.3 Mockup
+![](https://dl2.pushbulletusercontent.com/oR6Fl8JJTR0hfk9LbAlcgsnZ4D280xuf/picture.jpg)
+![](https://dl2.pushbulletusercontent.com/nHwdfHaUrpVvXz7h9LWJDnNOC7Pciji5/picture.jpg)
+![](https://dl2.pushbulletusercontent.com/W3NRaCipCZNTAuwuc04lghxcpyk9pGYX/picture.jpg)
+![](https://dl2.pushbulletusercontent.com/QJrhnGsy2b43CvYqFwx6ngFMI6wh4m92/picture.jpg)
 
 ### 1.4 CRAP, Rule of Thirds & Målgruppsanpassning
 Contrast:

@@ -10,16 +10,16 @@ Restaurang tranan är en restaurang som bara serverar rika och kända personer. 
 
 Målgruppen kommer vara rika och kända personer som någon gång kommer vilja boka bord på restaurangen eller bara gå in och titta på vår sida. 
 
-### Persona 1: 
+**Persona 1:** 
 Zlatan, 34år gammal. En av världens mest kända fotbollsspelare. Vill gå in på sidan för att boka bord. 
 
-### Persona 2: 
+**Persona 2:** 
 Ronaldo, 55 år gammal spelade fotboll förr i tiden. Nu är han en pensionerad fotbollsspelare. Vill gå in på sidan för att leta information.
 
-### Scenario 1: 
+**Scenario 1: **
 Zlatan, en av världens mest kända fotbollsspelare. Han går in en dag på restaurang-tranan.com och ska boka bord. Han har också hört från nära vänner att tranan inte serverar till några vardagspersoner utan bara rika och kända människor, för att det är en lyxig restaurang. Men han går in på sidan och ser direkt hur proffsig den är. Han ser bilder på folk som varit där , bilder på mat mm. Men sen ser han en knapp som det står "boka nu" på. Så Zlatan klickar på knappen och får upp information om hur han kan boka och vilka bord han kan boka. Han ser att han kan boka genom att skriva in kontaktuppgifter, välja hur många och sen får han upp vilka bord som är lediga för antalet personer, genom att det kommer upp en bild som visar enkelt vilka som är tagna och vilka som går att boka. Så han väljer bord och sen så klickar han på boka och får sen ett sms som konformerar hans bokning.  
 
-### Scenario 2: 
+**Scenario 2:** 
 Ronaldo går in på hemsidan restaurang-tranen.com för att han vill få reda på vilken adress vår restaurang ligger på och kolla på menyn. Han möts av vår fina hemsida och hittar knappen "om oss" där klickar han och kommer fram till informationen han söker. Det står adress: Origovägen 4. Nu vet Ronaldo vart han ska åka. Sedan klickar han på menyn och får se allt som finns på menyn.
 
 
@@ -30,15 +30,15 @@ Ronaldo går in på hemsidan restaurang-tranen.com för att han vill få reda p�
 ![](https://dl2.pushbulletusercontent.com/QJrhnGsy2b43CvYqFwx6ngFMI6wh4m92/picture.jpg)
 
 ### 1.4 CRAP, Rule of Thirds & Målgruppsanpassning
-Contrast:
+**Contrast:**
 i vår hemsidan så är knappen för den sidan man är i mer mörk än dem andra.
 
-Repetition :
+**Repetition :**
 I vår hemsidan så använder vi samma fonts, ikoner, headings, färger and sid layout hela tiden.
 
 
-Alignment:
+**Alignment:**
 I vår hemsida så är allt fint utlagda i horisontell och vertikal linje.
 
-Proximity:
+**Proximity:**
 I vår hemsida så är inte allting huller om buller utan dem ligger under klara rubriker te.x. som vår mat som ligger under meny

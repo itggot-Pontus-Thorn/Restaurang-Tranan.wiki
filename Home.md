@@ -56,7 +56,7 @@ Vår sites olika delar håller ihop med varandra på ett väldigt bra sätt där
 ### 2.1 Versionhantering
 (Dagarna står för dagarna vi jobbade med projektet)
 
-Dag 1: Vi gjorde en sida som har svart bakgrund. Det vi gjorde var att ladda ned bilden från google och edita den med photoshop för att lägga till texten "Restaurang Tranan" och för att få bort det vita runt om tranan. Sedan la vi in det i hemsidan via css. Vi la sedan in fyra olika boxar under loggan det är våra navigerings knappar.
+Dag 1: Vi gjorde en sida som har svart bakgrund. Det första vi gjorde var att ladda ned en bild på en trana från google och edita den med photoshop för att lägga till texten "Restaurang Tranan" och för att få bort det vita runt om tranan. Sedan la vi in det i hemsidan via css. Vi la sedan in fyra olika boxar under loggan det är våra navigerings knappar.
 
 Dag 2: Vi la in bilder på maten vi erbjuder i hemsidan via css. Vi fixade lite på kontrasten när man klickar på navigerings knapparna och att det byts sida när man klickar på dem. Sen så la vi in lite information om priserna
 

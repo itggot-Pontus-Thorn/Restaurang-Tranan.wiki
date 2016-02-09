@@ -52,3 +52,12 @@ Sidan kommer se fancy ut och man kommer se priserna som är anpassade för rika 
 ### 1.5 Flödescchema / Sitemap
 
 Vår sites olika delar håller ihop med varandra på ett väldigt bra sätt där man kan navigera enkelt runt och det står tydligt olika saker. I dem olika delarna i siten så kommer det finnas information om dem anställda, maten, pris, hur man bokar, och om restaurangens historia.
+
+### 2.1 Versionhantering
+(Dagarna står för dagarna vi jobbade med projektet)
+
+Dag 1: Vi gjorde en sida som har svart bakgrund. Det vi gjorde var att ladda ned bilden från google och edita den med photoshop för att lägga till texten "Restaurang Tranan" och för att få bort det vita runt om tranan. Sedan la vi in det i hemsidan via css. Vi la sedan in fyra olika boxar under loggan det är våra navigerings knappar.
+
+Dag 2: Vi la in bilder på maten vi erbjuder i hemsidan via css. Vi fixade lite på kontrasten när man klickar på navigerings knapparna och att det byts sida när man klickar på dem. Sen så la vi in lite information om priserna
+
+Dag 3: Vi forsatte att lägga till information när man klickar på våra navigerings knappar.

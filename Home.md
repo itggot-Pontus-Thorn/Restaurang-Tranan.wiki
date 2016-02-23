@@ -61,3 +61,6 @@ Dag 1: Vi gjorde en sida som har svart bakgrund. Det första vi gjorde var att l
 Dag 2: Vi la in bilder på maten vi erbjuder i hemsidan via css. Vi fixade lite på kontrasten när man klickar på navigerings knapparna och att det byts sida när man klickar på dem. Sen så la vi in lite information om priserna
 
 Dag 3: Vi forsatte att lägga till information när man klickar på våra navigerings knappar.
+
+### 2.2 Upptadering av planering
+Vi valde att göra så att man bara kan se vilka bord som är lediga alltså man kan inte boka själv längre utan man får skriva ett mail till oss vart man helst vill sitta men man kan ej bestämma.

@@ -64,3 +64,5 @@ Dag 3: Vi forsatte att lägga till information när man klickar på våra navige
 
 ### 2.2 Upptadering av planering
 Vi valde att göra så att man bara kan se vilka bord som är lediga alltså man kan inte boka själv längre utan man får skriva ett mail till oss vart man helst vill sitta men man kan ej bestämma.
+
+Vi valde att ändra vår design helt. Dock har vi kvar samma idé med en navbar och en trana bild. Men vi har ändrat på färgschemat, designen på hem, designen på menyn och ändrat lite på vår navbar.

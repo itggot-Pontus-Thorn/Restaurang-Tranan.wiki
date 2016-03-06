@@ -71,3 +71,5 @@ Vi valde att ändra vår design helt. Dock har vi kvar samma idé med en navbar 
 
 ### 3.1 Slututvärdering
 I början så gick det lite långsamt och det var lite svårare när vi skulle göra dem här mockup bilderna för att få till grunden till hur designen skulle se ut och sen hur grunden för koden skulle vara var också lite jobbigt i början men sedan så plockade vi upp farten och vi kom in i arbetet. Scenariosen vi gjorde var till grund om hur lätt man skulle kunna navigera sidan vilket vi tycker vi gjorde ett bra jobb på. Photoshoppen gick bra till och vi gillade hur vi använde dem olika CRAP lagarna, The Rule of Thirds och hur vi anpassade sidan till vår målgrupp. Jag och Pontus hade ett fint samarbete och vi kunde kommunicera med varandra vad vi ville uppnå med sidan. Overall så var det ett lyckat projekt.
+
+Av: Pontus och Julian

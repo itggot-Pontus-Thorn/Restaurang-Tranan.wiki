@@ -66,3 +66,8 @@ Dag 3: Vi forsatte att lägga till information när man klickar på våra navige
 Vi valde att göra så att man bara kan se vilka bord som är lediga alltså man kan inte boka själv längre utan man får skriva ett mail till oss vart man helst vill sitta men man kan ej bestämma.
 
 Vi valde att ändra vår design helt. Dock har vi kvar samma idé med en navbar och en trana bild. Men vi har ändrat på färgschemat, designen på hem, designen på menyn och ändrat lite på vår navbar.
+
+## 3 Utvärdering
+
+### 3.1 Slututvärdering
+I början så gick det lite långsamt och det var lite svårare när vi skulle göra dem här mockup bilderna för att få till grunden till hur designen skulle se ut och sen hur grunden för koden skulle vara var också lite jobbigt i början men sedan så plockade vi upp farten och vi kom in i arbetet. Scenariosen vi gjorde var till grund om hur lätt man skulle kunna navigera sidan vilket vi tycker vi gjorde ett bra jobb på. Photoshoppen gick bra till och vi gillade hur vi använde dem olika CRAP lagarna, The Rule of Thirds och hur vi anpassade sidan till vår målgrupp. Jag och Pontus hade ett fint samarbete och vi kunde kommunicera med varandra vad vi ville uppnå med sidan. Overall så var det ett lyckat projekt.
